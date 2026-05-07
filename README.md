@@ -1,0 +1,2 @@
+# autoGNM
+automate GNM
